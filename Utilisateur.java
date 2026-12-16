@@ -1,4 +1,3 @@
-
 public abstract class Utilisateur {
     private int id;
     private String nom;
